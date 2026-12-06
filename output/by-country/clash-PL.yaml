@@ -5,33 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 151.115.101.137
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 45.194.66.177
   port: 443
   udp: true
-  type: trojan
-  password: 2t19P7BWJYGjA-e6JWJre37YC4REvxuS
-  sni: static.24ip.me
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 89.40.1.66
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
 proxy-groups:
 - name: PROXIES
   type: select
