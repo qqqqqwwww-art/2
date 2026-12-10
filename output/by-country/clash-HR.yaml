@@ -13,7 +13,7 @@ proxies:
   tls: true
   servername: cloud-3ijg.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -31,7 +31,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
-  server: shop-2pbd.sagereef.org
+  server: 45.95.169.44
   port: 443
   udp: true
   type: vless
@@ -39,7 +39,7 @@ proxies:
   tls: true
   servername: shop-2pbd.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
