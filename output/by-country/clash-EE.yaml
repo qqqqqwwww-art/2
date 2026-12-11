@@ -16,7 +16,7 @@ proxies:
     public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
     short-id: 83ccdf1a74af46f1
   servername: 6afe6ft.ee1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
